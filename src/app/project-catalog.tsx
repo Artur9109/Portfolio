@@ -15,7 +15,7 @@ const filterGroups = [
   {
     key: "category",
     label: "Realizacja",
-    options: ["Wszystkie", "WordPress", "Next.js", "UX/UI"],
+    options: ["Wszystkie", "WordPress", "Next.js"],
   },
   {
     key: "year",
@@ -51,11 +51,12 @@ export default function ProjectCatalog() {
       <main className="project-index" id="top">
         <header className="project-index__hero">
           <h1>
-            Wybrane projekty, które zamieniają pomysły w działające strony.
+            Projekty stron dla firm, których klienci szukają oferty i kontaktu.
           </h1>
           <p>
-            Projektuję i tworzę strony internetowe, które dobrze wyglądają,
-            szybko działają i pomagają rozwijać biznes.
+            Każdy projekt zaczynał się od tego samego pytania: co klient,
+            który już trafił do firmy, ma znaleźć na stronie, żeby łatwo
+            podjąć decyzję i się skontaktować.
           </p>
         </header>
 

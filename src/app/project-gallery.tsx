@@ -6,7 +6,7 @@ import { useState } from "react";
 import ArrowIcon from "./arrow-icon";
 import { projects } from "./project-data";
 
-const filters = ["Wszystkie", "WordPress", "Next.js", "UX/UI"] as const;
+const filters = ["Wszystkie", "WordPress", "Next.js"] as const;
 type ProjectFilter = (typeof filters)[number];
 
 export default function ProjectGallery() {
@@ -20,7 +20,7 @@ export default function ProjectGallery() {
     <section aria-labelledby="projects-title" className="home-projects" id="projects">
       <div className="home-projects__heading">
         <h2 id="projects-title">
-          Wybrane projekty <span>({String(visibleProjects.length).padStart(2, "0")})</span>
+          Wybrane projekty <span>({String(projects.length).padStart(2, "0")})</span>
         </h2>
         <div aria-label="Filtruj projekty" className="project-filters" role="group">
           {filters.map((filter) => (

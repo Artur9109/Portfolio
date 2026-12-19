@@ -70,7 +70,7 @@ export default function ContactForm() {
         />
       </div>
       <div className="contact-form__fields">
-        <label className="contact-visually-hidden" htmlFor="contact-name">
+        <label className="contact-form__label" htmlFor="contact-name">
           Imię i nazwisko
         </label>
         <input
@@ -82,7 +82,7 @@ export default function ContactForm() {
           required
         />
 
-        <label className="contact-visually-hidden" htmlFor="contact-email">
+        <label className="contact-form__label" htmlFor="contact-email">
           Adres e-mail
         </label>
         <input
@@ -95,7 +95,7 @@ export default function ContactForm() {
           type="email"
         />
 
-        <label className="contact-visually-hidden" htmlFor="contact-subject">
+        <label className="contact-form__label" htmlFor="contact-subject">
           Temat
         </label>
         <input
@@ -107,7 +107,7 @@ export default function ContactForm() {
           required
         />
 
-        <label className="contact-visually-hidden" htmlFor="contact-message">
+        <label className="contact-form__label" htmlFor="contact-message">
           Wiadomość
         </label>
         <div className="contact-form__message contact-form__wide">
@@ -137,9 +137,9 @@ export default function ContactForm() {
           <ArrowIcon />
         </button>
         <p>
-          Wysyłając wiadomość, akceptujesz
-          <br />
-          <Link href="/polityka-prywatnosci">Politykę prywatności.</Link>
+          Administratorem danych jest Artur Kowalczyk, ARTUR.DEV. Dane z
+          formularza służą tylko do odpowiedzi na wiadomość. Szczegóły w{" "}
+          <Link href="/polityka-prywatnosci">Polityce prywatności</Link>.
         </p>
       </div>
 

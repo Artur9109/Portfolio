@@ -12,11 +12,35 @@ type ContactPayload = {
   website?: unknown;
 };
 
+const rateLimitWindowMs = 10 * 60 * 1000;
+const rateLimitMax = 5;
+const rateLimitHits = new Map<string, number[]>();
+
+function isRateLimited(request: Request) {
+  const ip =
+    request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
+    request.headers.get("x-real-ip") ||
+    "unknown";
+  const now = Date.now();
+  const hits = (rateLimitHits.get(ip) ?? []).filter(
+    (time) => now - time < rateLimitWindowMs,
+  );
+  hits.push(now);
+  rateLimitHits.set(ip, hits);
+  return hits.length > rateLimitMax;
+}
+
 function readString(value: unknown) {
   return typeof value === "string" ? value.trim() : "";
 }
 
 export async function POST(request: Request) {
+  if (isRateLimited(request)) {
+    return Response.json(
+      { message: "Za dużo wiadomości w krótkim czasie. Spróbuj ponownie za kilka minut." },
+      { status: 429 },
+    );
+  }
   let payload: ContactPayload;
 
   try {

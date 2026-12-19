@@ -13,18 +13,18 @@ export default function Home() {
             <div className="home-hero__copy">
               <h1 className="home-hero__title" id="home-title">
                 <span className="home-hero__line">
-                  Twoja firma zasługuje
+                  Klient z polecenia
                 </span>
                 <span className="home-hero__line">
-                  na stronę, która <span className="highlight">robi więcej</span>
+                  wchodzi na Twoją stronę
                 </span>
                 <span className="home-hero__line">
-                  niż dobre pierwsze wrażenie.
+                  i ma <span className="highlight">znaleźć ofertę,</span> cennik i kontakt.
                 </span>
               </h1>
               <p className="home-hero__availability">
                 <span aria-hidden="true" className="home-hero__dot" />
-                Dostępny do nowych projektów od listopada 2026
+                Dostępny do nowych projektów
               </p>
             </div>
             <p className="home-hero__intro">

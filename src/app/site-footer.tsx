@@ -16,7 +16,7 @@ export default function SiteFooter() {
           <span aria-hidden="true" className="home-footer__dot" />
           Masz projekt?
         </p>
-        <p className="home-footer__response">Odpowiadam w 24 h</p>
+        <p className="home-footer__response">Odpowiadam zazwyczaj w ciągu 24 godzin</p>
       </div>
 
       <h2 className="home-footer__headline">
@@ -49,6 +49,13 @@ export default function SiteFooter() {
           <span>Figma</span>
         </div>
         <div className="home-footer__column">
+          <h3>Profil</h3>
+          <a href="https://www.linkedin.com/in/artur-kowalczyk-998b33345/" rel="noopener noreferrer" target="_blank">
+            LinkedIn
+          </a>
+          <span>Artur Kowalczyk</span>
+        </div>
+        <div className="home-footer__column">
           <h3>Lokalizacja</h3>
           <span>Polska</span>
           <span>pracuję zdalnie</span>
@@ -56,7 +63,7 @@ export default function SiteFooter() {
       </div>
 
       <div className="home-footer__bottom">
-        <span>© 2026 Artur</span>
+        <span>© 2026 Artur Kowalczyk, ARTUR.DEV</span>
         <Link aria-label="ARTUR.DEV, strona główna" href="/">
           ARTUR.DEV
         </Link>

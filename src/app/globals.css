@@ -4,7 +4,7 @@
   /* Colors */
   --color-bg: #F2F0EB;
   --color-text: #151515;
-  --color-text-muted: #77736B;
+  --color-text-muted: #5F5B54;
   --color-text-on-dark-muted: #8F8B83;
   --color-accent: #C8FF3D;
   --color-line: #D0CDC5;
@@ -2755,3 +2755,5 @@ main {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+.contact-form__label{display:block;font-size:var(--text-sm,14px);font-weight:600;margin-bottom:6px}
