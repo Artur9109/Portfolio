@@ -5,11 +5,11 @@ import SiteFooter from "../site-footer";
 export const metadata: Metadata = {
   title: "O mnie — ARTUR.DEV",
   description:
-    "Projektuję i buduję strony internetowe w WordPressie i Next.js — od projektu w Figmie po wdrożenie.",
+    "Artur Kowalczyk, ARTUR.DEV. Projektuję i buduję strony dla firm usługowych w WordPressie i Next.js, od projektu w Figmie po wdrożenie.",
 };
 
 const experience = [
-  { role: "Freelance WordPress Developer", period: "Od 2020" },
+  { role: "Freelancer, strony WordPress i Next.js", period: "Od 2022" },
   { role: "Projektant UX/UI dla agencji", period: "Współpraca" },
   { role: "Strony Next.js", period: "2024" },
 ];
@@ -38,7 +38,7 @@ export default function AboutPage() {
       <main className="about-page" id="top">
         <section aria-labelledby="about-title" className="about-intro">
           <h1 id="about-title">
-            <span>Cześć, jestem Artur. Projektuję i buduję strony</span>
+            <span>Cześć, jestem Artur Kowalczyk. Projektuję i buduję strony</span>
             <span>internetowe w WordPressie i Next.js. Od projektu</span>
             <span>
               w Figmie po gotowy kod, <mark>bez szablonów.</mark>
@@ -97,7 +97,7 @@ export default function AboutPage() {
               </p>
               <p>
                 Współpracuję zarówno bezpośrednio z klientami, jak i z agencjami interaktywnymi. W
-                zależności od projektu pełnię rolę projektanta, front-end developera lub realizuję
+                zależności od projektu pełnię rolę projektanta, programisty front-endu lub realizuję
                 cały proces — od analizy i projektu, po wdrożenie i dalsze wsparcie.
               </p>
               <p>

@@ -88,3 +88,6 @@ vite.config.ts.timestamp-*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# lokalne zrzuty ekranów
+ekrany/

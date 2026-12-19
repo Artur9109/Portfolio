@@ -66,7 +66,7 @@ export const projects = [
       "Zaprojektowałem w Figmie nową stronę i wdrożyłem ją na WordPressie. Punktem wyjścia było uporządkowanie informacji: oferta ma jasną hierarchię, a każda treść ma swoje miejsce. Do tego spójna, stonowana oprawa wizualna, która pasuje do marki premium i nie odciąga uwagi od treści.",
     outcome:
       "Strona jest czytelna i spójna z charakterem marki. Osoba zainteresowana wydarzeniem szybko znajduje to, czego szuka, i rozumie, co oferuje organizator.",
-    scope: ["Strona internetowa", "Oferta wydarzeń", "Psychologia sprzedaży"],
+    scope: ["Strona internetowa", "Oferta wydarzeń", "Czytelna oferta wydarzeń"],
     width: 1200,
     height: 800,
     size: "project-card--six",

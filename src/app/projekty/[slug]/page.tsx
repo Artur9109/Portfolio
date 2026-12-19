@@ -25,9 +25,12 @@ export async function generateMetadata({
   return {
     title: `${project.name} — Projekty ARTUR.DEV`,
     description: project.intro,
+    alternates: { canonical: `/projekty/${project.slug}` },
     openGraph: {
-      title: `${project.name} — ARTUR.DEV`,
+      title: `${project.name}, Artur Kowalczyk, ARTUR.DEV`,
       description: project.intro,
+      url: `/projekty/${project.slug}`,
+      images: [{ url: project.image, alt: project.alt }],
     },
   };
 }

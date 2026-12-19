@@ -24,17 +24,9 @@ export default function PrivacyPolicyPage() {
         <header className="policy-page__intro">
           <p className="policy-page__eyebrow">Informacje prawne / 01</p>
           <h1>Polityka prywatności</h1>
-          <p className="policy-page__updated">Ostatnia aktualizacja: [data aktualizacji]</p>
+          <p className="policy-page__updated">Ostatnia aktualizacja: 19 grudnia 2026</p>
         </header>
 
-        <aside aria-label="Informacja o wersji dokumentu" className="policy-page__notice">
-          <strong>Wersja robocza</strong>
-          <p>
-            To przykładowa treść do uzupełnienia. Przed publikacją wpisz dane administratora,
-            sprawdź faktycznie używane narzędzia i okresy przechowywania oraz usuń zapisy,
-            które nie dotyczą tej strony.
-          </p>
-        </aside>
 
         <div className="policy-page__layout">
           <nav aria-label="Spis treści" className="policy-page__contents">
@@ -50,9 +42,9 @@ export default function PrivacyPolicyPage() {
             <section aria-labelledby="policy-administrator" id="administrator">
               <h2 id="policy-administrator">1. Administrator danych</h2>
               <p>
-                Administratorem danych osobowych jest [imię i nazwisko lub pełna nazwa firmy],
-                z siedzibą pod adresem [adres]. W sprawach dotyczących danych możesz napisać na
-                adres <a href="mailto:grafika.artkow@gmail.com">grafika.artkow@gmail.com</a>.
+                Administratorem danych osobowych jest Artur Kowalczyk, działający pod marką
+                ARTUR.DEV. W sprawach dotyczących danych możesz napisać na adres{" "}
+                <a href="mailto:grafika.artkow@gmail.com">grafika.artkow@gmail.com</a>.
               </p>
             </section>
 
@@ -80,10 +72,6 @@ export default function PrivacyPolicyPage() {
                   ustalenia, dochodzenia lub obrony roszczeń oraz zapewnienia bezpieczeństwa
                   serwisu;
                 </li>
-                <li>
-                  prowadzenia statystyk odwiedzin, wyłącznie jeśli takie narzędzia są używane
-                  i istnieje odpowiednia podstawa prawna.
-                </li>
               </ul>
               <p>
                 W zależności od celu podstawą może być podjęcie działań przed zawarciem umowy,
@@ -95,20 +83,18 @@ export default function PrivacyPolicyPage() {
             <section aria-labelledby="policy-recipients" id="odbiorcy">
               <h2 id="policy-recipients">4. Odbiorcy danych</h2>
               <p>
-                Dane mogą być powierzane dostawcom usług wspierających działanie strony, na
-                przykład hostingu, poczty elektronicznej, obsługi formularza lub narzędzi
-                analitycznych, jeśli są wykorzystywane. Każdorazowo zakres przekazywanych danych
-                powinien być ograniczony do niezbędnego minimum.
+                Dane z formularza kontaktowego są przekazywane dostawcom, którzy obsługują
+                działanie strony i wysyłkę wiadomości: Vercel (hosting strony) oraz Resend
+                (wysyłka wiadomości z formularza). Zakres przekazywanych danych jest ograniczony
+                do niezbędnego minimum.
               </p>
             </section>
 
             <section aria-labelledby="policy-cookies" id="cookies">
               <h2 id="policy-cookies">5. Pliki cookies</h2>
               <p>
-                Strona może korzystać z plików cookies lub podobnych technologii niezbędnych do
-                jej prawidłowego działania. Jeśli zostaną wdrożone dodatkowe cookies, na przykład
-                analityczne lub marketingowe, należy opisać ich dostawców, cele, czas działania
-                oraz sposób uzyskiwania zgody.
+                Strona nie używa cookies analitycznych ani marketingowych. Przeglądarka może
+                zapisywać wyłącznie dane techniczne niezbędne do prawidłowego działania strony.
               </p>
               <p>
                 Ustawieniami cookies możesz zarządzać w swojej przeglądarce. Ograniczenie
@@ -121,7 +107,6 @@ export default function PrivacyPolicyPage() {
               <p>
                 Dane przechowujemy przez okres potrzebny do obsługi sprawy, której dotyczą, a
                 następnie przez czas wymagany przepisami lub potrzebny do przedawnienia roszczeń.
-                Konkretne okresy należy dopasować do rodzaju danych i faktycznych procesów.
               </p>
             </section>
 

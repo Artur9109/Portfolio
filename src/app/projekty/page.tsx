@@ -4,7 +4,7 @@ import SiteFooter from "../site-footer";
 
 export const metadata: Metadata = {
   title: "Projekty — ARTUR.DEV",
-  description: "Wybrane projekty stron internetowych i interfejsów Artura.",
+  description: "Wybrane projekty stron dla firm usługowych, Artur Kowalczyk, ARTUR.DEV.",
 };
 
 export default function ProjectsPage() {
